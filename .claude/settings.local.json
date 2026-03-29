@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python:*)",
+      "Bash(\"c:/Resumes/Projects/finalfour/add_cells.py\":*)"
+    ]
+  }
+}
